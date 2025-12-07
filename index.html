@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadro de Tarefas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Atividades</h1>
+        <button id="nova-tarefa" class="criar">+ Criar Tarefa</button>
+    </header>
+
+    <main>
+        <section class="coluna" data-status="fazer">
+            <div class="colum_title"><h2>A Fazer</h2></div>
+            <div class="task-list" id="fazer-lista"></div>
+        </section>
+        <section class="coluna" data-status="progresso">
+            <div class="colum_title"><h2>Em Progresso</h2></div>
+            <div class="task-list" id="progresso-lista"></div>
+        </section>
+        <section class="coluna" data-status="concluido">
+            <div class="colum_title"><h2>Concluído</h2></div>
+            <div class="task-list" id="concluido-lista"></div>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <header class="header_tarefa">
+                <h2>Criar Nova Tarefa</h2>
+                <span class="close">&times;</span>
+            </header>
+            <form id="task-form">
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" name="titulo" placeholder="Digite o título da tarefa" required>
+                <label for="descricao">Descrição</label>
+                <textarea id="descricao" rows="3" placeholder="Escreva a descrição da terefa"></textarea>
+                <label for="prioridade">Prioridade</label>
+                <select id="prioridade">
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <label for="data_validade">Data de Validade</label>
+                <input id="data_validade" type="date" required>
+                <button type="submit" id="salvar" class="salvar">Salvar Tarefa</button>
+            </form>
+        </div>
+    </div>
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+
+</html>

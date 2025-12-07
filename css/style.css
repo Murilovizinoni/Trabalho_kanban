@@ -1,0 +1,244 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: blueviolet;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: white;
+    color: blueviolet;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(223, 217, 217);
+}
+
+main {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.coluna {
+    width: 350px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: rgb(218, 214, 214);
+    box-shadow: 2px 5px 4px 0px rgba(0, 0, 0, 0.3);
+    max-height: 400px;
+}
+
+.colum_title {
+    display: block;
+}
+
+.task-list {
+    max-height: 300px;
+    overflow: auto;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.task-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.tarefa {
+    position: relative;
+    width: 300px;
+    padding: 10px 10px 10px 18px;
+    background-color: whitesmoke;
+    margin: 8px 0;
+    box-shadow: 1px 3px 4px 0px rgba(0, 0, 0, 0.08);
+    border-radius: 5px;
+}
+
+.tarefa::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background: #888;
+}
+
+.tarefa h3 {
+    margin: 0 0 6px;
+    color: #444;
+}
+
+.tarefa .meta {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 20px auto;
+    padding: 0px;
+    border: 1px solid #888;
+    width: 500px;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+.header_tarefa {
+    background-color: blueviolet;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 10px 0 5px 10px;
+}
+
+#titulo,
+#descricao,
+#prioridade,
+#data_validade {
+    width: 90%;
+    margin: 0 10px 10px 10px;
+}
+
+.close {
+    color: white;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: rgb(199, 150, 245);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+textarea {
+    resize: none;
+}
+
+.salvar {
+    width: 150px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.salvar:hover {
+    background-color: rgb(121, 39, 197);
+}
+
+/*Fim Modal*/
+
+.tarefa {
+    position: relative;
+    background: #fff;
+    padding: 12px 12px 12px 20px;
+    margin: 8px 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e6e6e6;
+    /*cursor: grab; Não funciona*/
+}
+
+.tarefa:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0px;
+    bottom: 0px;
+    width: 9px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    background: #888;
+}
+
+.tarefa.baixa::before {
+    background: green;
+}
+
+.tarefa.media::before {
+    background: yellow;
+}
+
+.tarefa.alta::before {
+    background: red;
+}
+
+.tarefa h3 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+    color: #2b2b2b;
+}
+
+.tarefa p {
+    margin: 0 0 8px;
+    color: #444;
+}
+
+.tarefa .meta {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/*.tarefa:active {
+    cursor: grabbing;
+} Não funcionou*/ 
+
+
+.remover {
+    background: transparent;
+    border: none;
+    color: #c00;
+    cursor: pointer;
+    font-weight: bold;
+}
